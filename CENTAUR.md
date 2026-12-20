@@ -1,6 +1,6 @@
 # CENTAUR Protocol: Plato's Kaleidoscope Four-Era Slide Banks & Cutoff Discipline
 
-This plain-English hub (`Atlas3DSS/platos-kaleidoscope`, part of the [Plato family](https://github.com/Atlas3DSS/platos-toolkit)) coordinates four standalone chronological era repositories, all tied directly back to [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools) and [Atlas3DSS/unlv-masters-thesis](https://github.com/Atlas3DSS/unlv-masters-thesis) (Tracks `01`, `02`, `06`, and `07`).
+This plain-English hub (`Atlas3DSS/platos-kaleidoscope`, part of the [Plato family](https://github.com/Atlas3DSS/platos-toolkit)) coordinates four standalone chronological era repositories, all tied directly back to [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools) and [Atlas3DSS/unlv-masters-thesis](https://github.com/Atlas3DSS/unlv-masters-thesis) (Tracks `01B`, `02`, `06`, and `07`).
 
 ## 1. Linked Chronological Era Repositories
 
@@ -17,4 +17,9 @@ To isolate clean calibration reagents (accepting meat loss to strip modern pose/
 - **Included:** Ancient source texts + strictly pre-1925 public-domain philological/literary orthogonal translations (*Bible* strictly `<= KJV 1611`, plus at most `1978` 1st-ed NIV locally if licensed; zero after).
 - **Excluded:** Zero 1970s New-Age/Alan-Watts-era paraphrases, zero 1980s+ ideological churn/backlash, zero televangelists, zero modern swamis, zero religious-nationalist fusions, zero face-on-the-cover celebrity editions. Modern political/historical figures keep only their names and formal logic/game-theoretic invariants outside the dip-stick reagent.
 - **Per-Track Calls to Action (Anthropology, Linguistics, The Arts, & Embodied Kinesthetics):** See [CALL_TO_ACTION_KALEIDOSCOPE_HUMAN_PRIOR.md](https://github.com/Atlas3DSS/unlv-masters-thesis/blob/main/01_anthropology_linguistics/CALL_TO_ACTION_KALEIDOSCOPE_HUMAN_PRIOR.md) in `Atlas3DSS/unlv-masters-thesis`. Preserving genuine multi-modality human variance (text, audio, microtonal music, visual art, signing, dance, and micro-kinematics) under community custody is an irreproducible `4-8` bit variance pump that commercial scraping pipelines cannot afford to discover.
+
+## 3. Opt-In Integration Hooks
+
+This hub verifies standalone offline with Python `3.10+` standard library only and imposes no external workflow. Users integrating verified 4-era slide banks or calibration receipts into broader Atlas stacks can optionally inspect [Atlas3DSS/atlas-ingine](https://github.com/Atlas3DSS/atlas-ingine), [Atlas3DSS/atlas-verified-ledger](https://github.com/Atlas3DSS/atlas-verified-ledger), [Atlas3DSS/atlas-decision-966](https://github.com/Atlas3DSS/atlas-decision-966), and [Atlas3DSS/atlas-omni-wallet](https://github.com/Atlas3DSS/atlas-omni-wallet).
+
 - `certifies_zero_unknowns: false`.
