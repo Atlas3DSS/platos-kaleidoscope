@@ -20,6 +20,8 @@ Entry point: `python3 -B -m human_text_strata.cli <command>`.
 
 ## 3. Reproducibility Verification
 
+Verified baseline (`251190d`, license `LicenseRef-Apache-2.0-WITH-MITNC-1.0` in [LICENSE](LICENSE)): `20` hashed files (`21` tracked total), `3` offline unit tests, and `4/4` era `PREREG -> results` SHA-256 pins verified.
+
 ```bash
 sha256sum --strict -c SHA256SUMS.txt
 python3 -B -W error -m unittest discover -s tests -p 'test_*.py' -v
