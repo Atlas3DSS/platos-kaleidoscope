@@ -2,7 +2,7 @@
 
 ## 1. Python API (`human_text_strata`)
 
-- `ERA_REPOS`: registry linking all 4 chronological era repositories back to `Atlas3DSS/human-text-strata`, `Atlas3DSS/frm-tools`, and `Atlas3DSS/unlv-masters-thesis`.
+- `ERA_REPOS`: registry linking all 4 chronological era repositories back to `Atlas3DSS/platos-kaleidoscope`, `Atlas3DSS/platos-toolkit`, `Atlas3DSS/frm-tools`, and `Atlas3DSS/unlv-masters-thesis`.
 - `kaleidoscope_centroid(witness_vectors)`: L2-normalized centroid across orthogonal witness embeddings.
 - `gutenberg_cone_monotonic(left_cosines, right_cosines)`: validates two-sided monotonicity around the print center.
 - `route_slide_bank(query_vec, bank_centroids)`: routes projected queries to the nearest Era Slide Bank.

@@ -1,6 +1,6 @@
-# CENTAUR Protocol: Four-Era Slide Banks & Cutoff Discipline
+# CENTAUR Protocol: Plato's Kaleidoscope Four-Era Slide Banks & Cutoff Discipline
 
-This plain-English hub coordinates four standalone chronological era repositories, all tied directly back to [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools) and [Atlas3DSS/unlv-masters-thesis](https://github.com/Atlas3DSS/unlv-masters-thesis) (Tracks `01`, `02`, `06`, and `07`).
+This plain-English hub (`Atlas3DSS/platos-kaleidoscope`, part of the [Plato family](https://github.com/Atlas3DSS/platos-toolkit)) coordinates four standalone chronological era repositories, all tied directly back to [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools) and [Atlas3DSS/unlv-masters-thesis](https://github.com/Atlas3DSS/unlv-masters-thesis) (Tracks `01`, `02`, `06`, and `07`).
 
 ## 1. Linked Chronological Era Repositories
 

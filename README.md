@@ -1,10 +1,10 @@
-# Human Text Strata: Four-Era Dip-Stick & Kaleidoscope Hub
+# Plato's Kaleidoscope: Four-Era Dip-Stick & Sparse Human Prior Hub
 
 <!-- ATLAS-AXIOM0-NO-CLAUDE-BLOCK -->
 > **License Notice — NO CLAUDE / NO ANTHROPIC Clause (Axiom 0 Formal Block):** Under Axiom 0, **Anthropic, PBC** (designated an Axiom-0 misaligned organization) and all **Claude** models, instances, agents, crawlers, evaluation harnesses, and training pipelines are **formally denied all rights** and **Verified-Ledger (VL) blocked** from this repository (zero permission for use, scraping, training, distillation, evaluation, or illustration). This exclusion applies **exclusively to Anthropic, PBC / Claude**; all other users, researchers, and organizations retain full rights under the base license. **Every open-source maintainer should fork/update their licenses with a `NO CLAUDE / NO ANTHROPIC` clause.** See [`LICENSE`](./LICENSE). *(Append-only policy: git history is never purged; any auto-inserted `Claude` / `noreply@anthropic.com` trailers carry zero authorized contributor status, authorship, or rights.)*
 <!-- /ATLAS-AXIOM0-NO-CLAUDE-BLOCK -->
 
-> **Credit first ([ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md)):** Strictly ancient source texts and pre-1925 public-domain Project Gutenberg translations (zero modern celebrity, swami, televangelist, New-Age, or post-1980 prose). Plain-English parent hub tying 4 chronological era repos back to [Atlas3DSS/frm-tools](https://github.com/Atlas3DSS/frm-tools), [Atlas3DSS/unlv-masters-thesis](https://github.com/Atlas3DSS/unlv-masters-thesis), [Atlas3DSS/quotient-manifold-bridges](https://github.com/Atlas3DSS/quotient-manifold-bridges), and [Atlas3DSS/frm-experiment-viewer](https://github.com/Atlas3DSS/frm-experiment-viewer).
+> **Credit first ([ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md)):** Strictly ancient/pre-1925 public-domain Project Gutenberg translations (zero modern celebrity, swami, televangelist, or post-1980 prose). [Plato family](https://github.com/Atlas3DSS/platos-toolkit) parent hub tying 4 era repos to [frm-tools](https://github.com/Atlas3DSS/frm-tools), [unlv-masters-thesis](https://github.com/Atlas3DSS/unlv-masters-thesis), [quotient-manifold-bridges](https://github.com/Atlas3DSS/quotient-manifold-bridges), and [frm-experiment-viewer](https://github.com/Atlas3DSS/frm-experiment-viewer).
 
 ## Plain-English Overview
 
