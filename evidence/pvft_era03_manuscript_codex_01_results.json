@@ -1,0 +1,192 @@
+{
+  "study_id": "PVFT-ERA03-MANUSCRIPT-CODEX-01",
+  "prereg_sha256": "58872891f4cced67bc66ec411251d43898ce36a4c8f72aa890a7ae17f0428200",
+  "corpus_sha256": "014ffd086bf1f9e9a808ed6cde41843736fc4180fc3fd4233302079e9a99db22",
+  "certifies_zero_unknowns": false,
+  "gpu": "Tesla V100-PCIE-32GB",
+  "manuscript_stemma_metrics": {
+    "qwen35_0p8b": {
+      "bible_vulgate_vs_douay1582": {
+        "same_unit_cos": 0.57534,
+        "diff_unit_cos": 0.55021,
+        "margin": 0.02514,
+        "top1_acc": 0.09091
+      },
+      "bible_vulgate_vs_kjv1611": {
+        "same_unit_cos": 0.55774,
+        "diff_unit_cos": 0.53336,
+        "margin": 0.02438,
+        "top1_acc": 0.22727
+      },
+      "bible_douay1582_vs_kjv1611": {
+        "same_unit_cos": 0.9622,
+        "diff_unit_cos": 0.90416,
+        "margin": 0.05805,
+        "top1_acc": 0.90909
+      },
+      "douay_closer_to_vulgate_than_kjv": true,
+      "bible_genesis_douay_vs_kjv": {
+        "same_unit_cos": 0.96218,
+        "diff_unit_cos": 0.86312,
+        "margin": 0.09906,
+        "top1_acc": 0.91667
+      },
+      "quran_sale1734_vs_rodwell1861": {
+        "same_unit_cos": 0.9592,
+        "diff_unit_cos": 0.92837,
+        "margin": 0.03083,
+        "top1_acc": 0.78571
+      },
+      "vedanta_ramanuja_vs_sankara": {
+        "same_unit_cos": 0.89392,
+        "diff_unit_cos": 0.87875,
+        "margin": 0.01517,
+        "top1_acc": 0.375
+      }
+    },
+    "llama3_3b": {
+      "bible_vulgate_vs_douay1582": {
+        "same_unit_cos": 0.48728,
+        "diff_unit_cos": 0.43947,
+        "margin": 0.0478,
+        "top1_acc": 0.5
+      },
+      "bible_vulgate_vs_kjv1611": {
+        "same_unit_cos": 0.39783,
+        "diff_unit_cos": 0.36476,
+        "margin": 0.03307,
+        "top1_acc": 0.5
+      },
+      "bible_douay1582_vs_kjv1611": {
+        "same_unit_cos": 0.73857,
+        "diff_unit_cos": 0.65718,
+        "margin": 0.08139,
+        "top1_acc": 0.59091
+      },
+      "douay_closer_to_vulgate_than_kjv": true,
+      "bible_genesis_douay_vs_kjv": {
+        "same_unit_cos": 0.766,
+        "diff_unit_cos": 0.66709,
+        "margin": 0.09891,
+        "top1_acc": 0.91667
+      },
+      "quran_sale1734_vs_rodwell1861": {
+        "same_unit_cos": 0.9025,
+        "diff_unit_cos": 0.84569,
+        "margin": 0.05681,
+        "top1_acc": 0.92857
+      },
+      "vedanta_ramanuja_vs_sankara": {
+        "same_unit_cos": 0.85448,
+        "diff_unit_cos": 0.83345,
+        "margin": 0.02102,
+        "top1_acc": 0.375
+      }
+    },
+    "qwen35_4b": {
+      "bible_vulgate_vs_douay1582": {
+        "same_unit_cos": 0.45228,
+        "diff_unit_cos": 0.40518,
+        "margin": 0.04711,
+        "top1_acc": 0.95455
+      },
+      "bible_vulgate_vs_kjv1611": {
+        "same_unit_cos": 0.42539,
+        "diff_unit_cos": 0.3831,
+        "margin": 0.04228,
+        "top1_acc": 0.95455
+      },
+      "bible_douay1582_vs_kjv1611": {
+        "same_unit_cos": 0.93063,
+        "diff_unit_cos": 0.83506,
+        "margin": 0.09557,
+        "top1_acc": 0.95455
+      },
+      "douay_closer_to_vulgate_than_kjv": true,
+      "bible_genesis_douay_vs_kjv": {
+        "same_unit_cos": 0.91085,
+        "diff_unit_cos": 0.79485,
+        "margin": 0.116,
+        "top1_acc": 1.0
+      },
+      "quran_sale1734_vs_rodwell1861": {
+        "same_unit_cos": 0.94793,
+        "diff_unit_cos": 0.90371,
+        "margin": 0.04422,
+        "top1_acc": 0.85714
+      },
+      "vedanta_ramanuja_vs_sankara": {
+        "same_unit_cos": 0.86113,
+        "diff_unit_cos": 0.837,
+        "margin": 0.02413,
+        "top1_acc": 0.5
+      }
+    },
+    "qwen25_7b": {
+      "bible_vulgate_vs_douay1582": {
+        "same_unit_cos": 0.58952,
+        "diff_unit_cos": 0.5522,
+        "margin": 0.03733,
+        "top1_acc": 0.81818
+      },
+      "bible_vulgate_vs_kjv1611": {
+        "same_unit_cos": 0.53956,
+        "diff_unit_cos": 0.51004,
+        "margin": 0.02952,
+        "top1_acc": 0.90909
+      },
+      "bible_douay1582_vs_kjv1611": {
+        "same_unit_cos": 0.9271,
+        "diff_unit_cos": 0.87002,
+        "margin": 0.05707,
+        "top1_acc": 0.90909
+      },
+      "douay_closer_to_vulgate_than_kjv": true,
+      "bible_genesis_douay_vs_kjv": {
+        "same_unit_cos": 0.91717,
+        "diff_unit_cos": 0.84886,
+        "margin": 0.06831,
+        "top1_acc": 1.0
+      },
+      "quran_sale1734_vs_rodwell1861": {
+        "same_unit_cos": 0.96703,
+        "diff_unit_cos": 0.94011,
+        "margin": 0.02692,
+        "top1_acc": 0.92857
+      },
+      "vedanta_ramanuja_vs_sankara": {
+        "same_unit_cos": 0.9128,
+        "diff_unit_cos": 0.89522,
+        "margin": 0.01758,
+        "top1_acc": 0.375
+      }
+    }
+  },
+  "zero_shot_cross_model_bridge_k64": {
+    "k": 64,
+    "core_int4_kb": 2.125,
+    "mean_12pair_int4_top1": 0.23106,
+    "mean_12pair_fp32_top1": 0.22917,
+    "by_pair_int4": {
+      "qwen35_0p8b->llama3_3b": 0.04545,
+      "qwen35_0p8b->qwen35_4b": 0.02273,
+      "qwen35_0p8b->qwen25_7b": 0.02273,
+      "llama3_3b->qwen35_0p8b": 0.45455,
+      "llama3_3b->qwen35_4b": 0.27273,
+      "llama3_3b->qwen25_7b": 0.02273,
+      "qwen35_4b->qwen35_0p8b": 0.36364,
+      "qwen35_4b->llama3_3b": 0.38636,
+      "qwen35_4b->qwen25_7b": 0.02273,
+      "qwen25_7b->qwen35_0p8b": 0.5,
+      "qwen25_7b->llama3_3b": 0.27273,
+      "qwen25_7b->qwen35_4b": 0.38636
+    }
+  },
+  "verdicts": {
+    "E3_G1_bible_3way_stemma_retrieval": "PASS",
+    "E3_G2_quran_sale_rodwell_alignment": "PASS",
+    "E3_G3_codex_2kb_cross_family_bridge": "FLOP"
+  },
+  "n_pass": 2,
+  "n_total": 3
+}

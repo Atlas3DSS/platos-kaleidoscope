@@ -1,0 +1,144 @@
+{
+  "study_id": "PVFT-ERA01-CUNEIFORM-BRONZE-01",
+  "prereg_sha256": "cea07c9db90c07c4801559d88434cd8910e0a0632f1a553ab48209fd13d0ebe7",
+  "corpus_sha256": "014ffd086bf1f9e9a808ed6cde41843736fc4180fc3fd4233302079e9a99db22",
+  "certifies_zero_unknowns": false,
+  "gpu": "Tesla V100-PCIE-32GB",
+  "n_bronze_passages": 60,
+  "left_tail_lacuna_curves": {
+    "qwen35_0p8b": {
+      "p00": {
+        "mean_cos_vs_clean": 1.0,
+        "top1_retrieval": 1.0
+      },
+      "p15": {
+        "mean_cos_vs_clean": 0.95503,
+        "top1_retrieval": 1.0
+      },
+      "p30": {
+        "mean_cos_vs_clean": 0.91635,
+        "top1_retrieval": 1.0
+      },
+      "p45": {
+        "mean_cos_vs_clean": 0.85958,
+        "top1_retrieval": 0.91667
+      },
+      "p60": {
+        "mean_cos_vs_clean": 0.7868,
+        "top1_retrieval": 0.73333
+      }
+    },
+    "llama3_3b": {
+      "p00": {
+        "mean_cos_vs_clean": 1.0,
+        "top1_retrieval": 1.0
+      },
+      "p15": {
+        "mean_cos_vs_clean": 0.91285,
+        "top1_retrieval": 0.98333
+      },
+      "p30": {
+        "mean_cos_vs_clean": 0.86704,
+        "top1_retrieval": 0.9
+      },
+      "p45": {
+        "mean_cos_vs_clean": 0.8105,
+        "top1_retrieval": 0.86667
+      },
+      "p60": {
+        "mean_cos_vs_clean": 0.74245,
+        "top1_retrieval": 0.78333
+      }
+    },
+    "qwen35_4b": {
+      "p00": {
+        "mean_cos_vs_clean": 1.0,
+        "top1_retrieval": 1.0
+      },
+      "p15": {
+        "mean_cos_vs_clean": 0.93795,
+        "top1_retrieval": 0.98333
+      },
+      "p30": {
+        "mean_cos_vs_clean": 0.89533,
+        "top1_retrieval": 0.98333
+      },
+      "p45": {
+        "mean_cos_vs_clean": 0.84046,
+        "top1_retrieval": 0.93333
+      },
+      "p60": {
+        "mean_cos_vs_clean": 0.76659,
+        "top1_retrieval": 0.71667
+      }
+    },
+    "qwen25_7b": {
+      "p00": {
+        "mean_cos_vs_clean": 1.0,
+        "top1_retrieval": 1.0
+      },
+      "p15": {
+        "mean_cos_vs_clean": 0.96469,
+        "top1_retrieval": 1.0
+      },
+      "p30": {
+        "mean_cos_vs_clean": 0.94297,
+        "top1_retrieval": 0.98333
+      },
+      "p45": {
+        "mean_cos_vs_clean": 0.91298,
+        "top1_retrieval": 0.93333
+      },
+      "p60": {
+        "mean_cos_vs_clean": 0.8705,
+        "top1_retrieval": 0.8
+      }
+    }
+  },
+  "zero_shot_cross_model_bridge_k64": {
+    "k": 64,
+    "core_int4_kb": 2.125,
+    "mean_12pair_int4_top1": 0.27639,
+    "mean_12pair_fp32_top1": 0.28472,
+    "by_pair_int4": {
+      "qwen35_0p8b->llama3_3b": 0.01667,
+      "qwen35_0p8b->qwen35_4b": 0.03333,
+      "qwen35_0p8b->qwen25_7b": 0.01667,
+      "llama3_3b->qwen35_0p8b": 0.55,
+      "llama3_3b->qwen35_4b": 0.15,
+      "llama3_3b->qwen25_7b": 0.01667,
+      "qwen35_4b->qwen35_0p8b": 0.65,
+      "qwen35_4b->llama3_3b": 0.45,
+      "qwen35_4b->qwen25_7b": 0.01667,
+      "qwen25_7b->qwen35_0p8b": 0.35,
+      "qwen25_7b->llama3_3b": 0.48333,
+      "qwen25_7b->qwen35_4b": 0.58333
+    }
+  },
+  "zero_shot_cross_model_bridge_k32": {
+    "k": 32,
+    "core_int4_kb": 0.562,
+    "mean_12pair_int4_top1": 0.20972,
+    "mean_12pair_fp32_top1": 0.22083,
+    "by_pair_int4": {
+      "qwen35_0p8b->llama3_3b": 0.01667,
+      "qwen35_0p8b->qwen35_4b": 0.03333,
+      "qwen35_0p8b->qwen25_7b": 0.01667,
+      "llama3_3b->qwen35_0p8b": 0.35,
+      "llama3_3b->qwen35_4b": 0.1,
+      "llama3_3b->qwen25_7b": 0.01667,
+      "qwen35_4b->qwen35_0p8b": 0.53333,
+      "qwen35_4b->llama3_3b": 0.3,
+      "qwen35_4b->qwen25_7b": 0.01667,
+      "qwen25_7b->qwen35_0p8b": 0.28333,
+      "qwen25_7b->llama3_3b": 0.33333,
+      "qwen25_7b->qwen35_4b": 0.51667
+    }
+  },
+  "verdicts": {
+    "E1_G1_left_tail_monotonic_decay": "PASS",
+    "E1_G2_cuneiform_cross_model_2kb_hub": "FLOP"
+  },
+  "n_pass": 1,
+  "n_total": 2
+}

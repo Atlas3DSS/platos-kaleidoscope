@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "human-text-strata"
+version = "0.1.0"
+description = "Plain-English four-era pre-1925 parallel-text dip-stick hub, two-sided Gutenberg noise cone, and Kaleidoscope sparse human prior router tied to Atlas3DSS/frm-tools."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Atlas 3DSS" }]
+dependencies = []
+
+[project.scripts]
+human-text-strata = "human_text_strata.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["human_text_strata*"]

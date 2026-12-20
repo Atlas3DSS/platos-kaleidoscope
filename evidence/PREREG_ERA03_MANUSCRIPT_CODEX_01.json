@@ -1,0 +1,21 @@
+{
+  "study_id": "PVFT-ERA03-MANUSCRIPT-CODEX-01",
+  "era": "Era 03: Manuscript & Codex (~1 CE - 1450 CE)",
+  "version": "1.0",
+  "frozen_utc": "2026-12-20T23:06:00Z",
+  "certifies_zero_unknowns": false,
+  "corpus_sha256": "014ffd086bf1f9e9a808ed6cde41843736fc4180fc3fd4233302079e9a99db22",
+  "cutoff_rule": "Bible strictly <= KJV 1611 (Latin Vulgate + Douay-Rheims 1582 + KJV 1611; zero post-KJV churn), Quran strictly pre-1925 philological (Sale 1734 + Rodwell 1861), Diamond Sutra (Gemmell 1912 from Kumarajiva), Vedanta-Sutras (Thibaut SBE Ramanuja vs Sankara).",
+  "models": [
+    "Qwen/Qwen3.5-0.8B",
+    "NousResearch/DeepHermes-3-Llama-3-3B-Preview",
+    "Qwen/Qwen3.5-4B",
+    "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "gates": {
+    "E3_G1_bible_3way_stemma_retrieval": "Vulgate Latin <-> Douay-Rheims 1582 <-> KJV 1611 same-chapter cosine strictly beats diff-chapter cosine on all 3 pairs across 4/4 models",
+    "E3_G2_quran_sale_rodwell_alignment": "Sale 1734 <-> Rodwell 1861 same-surah top-1 retrieval >= 75% on 4/4 models",
+    "E3_G3_codex_2kb_cross_family_bridge": "Zero-shot k=64 (2.125 KB INT4) O(k) Procrustes calibrated on Era 1+2 retains >= 80% mean 12-pair top-1 retrieval on unseen Era 03 Codex passages"
+  },
+  "seed": 20261220
+}

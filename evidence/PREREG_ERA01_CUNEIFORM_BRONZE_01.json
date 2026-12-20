@@ -1,0 +1,20 @@
+{
+  "study_id": "PVFT-ERA01-CUNEIFORM-BRONZE-01",
+  "era": "Era 01: Cuneiform & Bronze Age (~3000 BCE - 1000 BCE)",
+  "version": "1.0",
+  "frozen_utc": "2026-12-20T23:06:00Z",
+  "certifies_zero_unknowns": false,
+  "corpus_sha256": "014ffd086bf1f9e9a808ed6cde41843736fc4180fc3fd4233302079e9a99db22",
+  "cutoff_rule": "Strictly pre-1925 Assyriological/Egyptological public-domain translations (Gilgamesh Jastrow-Clay 1920 & Langdon 1917 Cuneiform, Deluge Budge 1920, Hammurabi Johns 1903, Book of the Dead Renouf 1904, Ptah-Hotep Gunn 1906); zero modern prose.",
+  "models": [
+    "Qwen/Qwen3.5-0.8B",
+    "NousResearch/DeepHermes-3-Llama-3-3B-Preview",
+    "Qwen/Qwen3.5-4B",
+    "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "gates": {
+    "E1_G1_left_tail_monotonic_decay": "Left-tail physical-witness lacuna erasure p in {0.0,0.15,0.30,0.45,0.60} decreases representation cosine strictly monotonically on 4/4 models",
+    "E1_G2_cuneiform_cross_model_2kb_hub": "Zero-shot k=64 (2.125 KB INT4) O(k) Procrustes calibrated on Era 2/3 retains >= 75% mean 12-pair top-1 retrieval on unseen Era 01 Bronze Age passages"
+  },
+  "seed": 20261220
+}
