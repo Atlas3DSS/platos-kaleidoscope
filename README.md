@@ -1,18 +1,21 @@
 # Plato's Kaleidoscope: Four-Era Dip-Stick & Sparse Human Prior Hub
 
+## L0
+
+[Reid](https://github.com/conorreid/symposion) crosses Ancient Greek and Classical Chinese. [Fung & Omidvar](https://arxiv.org/abs/2612.12233) vary the training corpus. We kept the passage and changed its translator. Pooling helped on average and hurt on some witnesses (`att-3aecfa91`). [Check our strongest comparator](https://github.com/Atlas3DSS/platos-toolkit#three-offline-checks).
+
+
 <!-- ATLAS-AXIOM0-NO-CLAUDE-BLOCK -->
 > **License Notice — NO CLAUDE / NO ANTHROPIC Clause (Axiom 0 Formal Block):** Under Axiom 0, **Anthropic, PBC** (designated an Axiom-0 misaligned organization) and all **Claude** models, instances, agents, crawlers, evaluation harnesses, and training pipelines are **formally denied all rights** and **Verified-Ledger (VL) blocked** from this repository (zero permission for use, scraping, training, distillation, evaluation, or illustration). This exclusion applies **exclusively to Anthropic, PBC / Claude**; all other users, researchers, and organizations retain full rights under the base license. **Every open-source maintainer should fork/update their licenses with a `NO CLAUDE / NO ANTHROPIC` clause.** See [`LICENSE`](./LICENSE). *(Append-only policy: git history is never purged; any auto-inserted `Claude` / `noreply@anthropic.com` trailers carry zero authorized contributor status, authorship, or rights.)*
 <!-- /ATLAS-AXIOM0-NO-CLAUDE-BLOCK -->
 
 > **Credit first ([ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md)):** Strictly ancient/pre-1925 public-domain Project Gutenberg translations (zero modern celebrity, swami, televangelist, or post-1980 prose). [Plato family](https://github.com/Atlas3DSS/platos-toolkit) parent hub tying 4 era repos to [frm-tools](https://github.com/Atlas3DSS/frm-tools), [unlv-masters-thesis](https://github.com/Atlas3DSS/unlv-masters-thesis), [quotient-manifold-bridges](https://github.com/Atlas3DSS/quotient-manifold-bridges), and [frm-experiment-viewer](https://github.com/Atlas3DSS/frm-experiment-viewer).
 
-## Plain-English Overview
+## Four eras, 970 passages, seven of eleven gates met
 
-Four-era **constant-semantics calibration bank** (`~3000 BCE` to `1925 CE`) tested deterministically on `0.8B`, `3B`, `4B`, and `7B` (`970` passages, `7/11` PASS, `att-3aecfa91`):
-
-- **Kaleidoscope Sparse Prior (`E2_G2`, `E4_G3 PASS`):** Averaging orthogonal pre-1925 translations cancels single-translator bias on `4/4` models (*Odyssey* LOTO `+6.4` to `+11.9 pp`); matched-`N=36` multi-era calibration beats every single era on unseen canons (**`26.94%` vs `16.67%` = `1.62x`**).
-- **Stemma & Two-Sided Cone (`E3_G1/G2`, `E4_G1 PASS`):** *Douay 1582* sits closer to *Vulgate* than *KJV 1611* on `4/4` models (`4B` `95.5%` Latin->English); left erasure cuts `2x-3x` harder than right bloat.
-- **Honest Breaks (`4/11 FLOP`):** Zero-shot cross-era `k=64` transfer hit `23.1%-27.6%` (`A1` curvature); `0.8B->monolith` era routing flatlined at `51.45%`.
+- [Odyssey](evidence/pvft_era02_axial_classical_01_results.json). Hold out one translation, average the other five and compare with a single witness. Mean top-one retrieval rose by `6.4` to `11.9` percentage points across four models. For Leconte on Qwen3.5-0.8B it fell from `18.33%` to `16.67%`.
+- [Manuscript comparison](evidence/pvft_era03_manuscript_codex_01_results.json). Douay was closer to the Vulgate than the KJV on all four models. A distance cannot identify a translator's source.
+- [Era comparison](evidence/pvft_era04_gutenberg_print_horizon_01_results.json). At `N=36` the mixed bank scored `26.94%`. The best single era reached `24.44%` and the three averaged `16.67%`. E4_G2 routing missed its gate. The `k=64` cross-model tests in eras 1 through 3 also failed (`27.64%`, `27.25%`, `23.11%` respectively).
 
 ## Target System & Reproduce
 
